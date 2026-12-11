@@ -1,0 +1,22 @@
+{
+ "app": {
+  "code": 18,
+  "file": "app_18.pak",
+  "notes": "출력 비교 기록 찾기 수정, 네오챔프 기본 버튼 삭제, 자동 업데이트",
+  "sha": "0a242150ee9f410868242cdfd92941cdcf7e20d3186fb1289cda63d04b2c9a19"
+ },
+ "fw": [
+  {
+   "name": "NC3000Octa_V1.47_restart170.bin",
+   "file": "fw_0_63d51246.pak",
+   "note": "트리클 실행시간 1~5분, 재충전 전압 1.70V",
+   "sha": "63d5124640de19b7611cd6b17eba618415fdb375227563ff8f339eeeca5ac778"
+  },
+  {
+   "name": "NC3000Pro_V2.59_trickle.bin",
+   "file": "fw_1_1fb359e8.pak",
+   "note": "트리클 실행시간 1~5분",
+   "sha": "1fb359e8cfcd2ae129a3f6d2dc584be5907f81eedc3768e2667650e65b1e6bb5"
+  }
+ ]
+}

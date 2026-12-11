@@ -1,2 +1,1 @@
-# nc3000-monitor
-NC3000 monitor update files (sealed)
+NC3000 monitor update files. Sealed; usable only by the app.
